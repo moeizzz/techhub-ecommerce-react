@@ -1,0 +1,53 @@
+/* src/components/NavBar.css */
+
+/* 1. Main Navbar Background */
+.custom-navbar {
+  background-color: #004bb5;
+}
+
+/* 2. Logo Colors */
+.logo-tech {
+  color: #ffffff;
+  font-weight: normal;
+}
+
+.logo-hub {
+  color: #FFA300;
+  font-weight: bold;
+}
+
+/* 3. Link Styles & Hover Effect */
+/* 3. Link Styles & Hover Effect */
+
+/* This targets EVERY link inside the navbar, forcing them to be identical */
+.custom-navbar .nav-link {
+  color: #ffffff !important; 
+  font-weight: 500 !important; /* 500 is the sweet spot for medium, balanced text */
+  font-size: 1.15rem !important;
+  padding-left: 20px !important;
+  padding-right: 20px !important;
+  transition: color 0.2s ease-in-out;
+}
+
+.custom-navbar .nav-link:hover {
+  color: #FFA300 !important; 
+}
+
+
+
+
+/* 4. Search Bar Customization */
+.search-input {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-radius: 20px 0 0 20px !important; /* Rounds the left side */
+  border-right: none;
+  box-shadow: none !important;
+}
+
+.search-icon-box {
+  background-color: #ffffff !important;
+  border-radius: 0 20px 20px 0 !important; /* Rounds the right side */
+  border-left: none;
+  cursor: pointer;
+}

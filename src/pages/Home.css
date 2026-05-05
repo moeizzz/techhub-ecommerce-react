@@ -1,0 +1,19 @@
+/* src/pages/Home.css */
+.hero-section {
+  background-size: cover;
+  background-position: center;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.hero-btn {
+  background-color: #FFA300;
+  border: none;
+  color: #000;
+  transition: background-color 0.2s;
+}
+
+.hero-btn:hover {
+  background-color: #e69100;
+}

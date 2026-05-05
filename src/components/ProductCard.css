@@ -1,0 +1,15 @@
+/* src/components/ProductCard.css */
+.tech-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: none;
+}
+
+.tech-card:hover {
+  transform: translateY(-5px); /* Makes the card "lift" when hovered */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.tech-card-img {
+  height: 220px;
+  object-fit: cover;
+}

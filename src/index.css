@@ -1,0 +1,26 @@
+/* src/index.css */
+/* Wipe out Vite's default spacing that breaks layouts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f8f9fa; /* Very light gray for the whole site */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* src/index.css */
+
+/* Define the animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Apply it to a class we can use anywhere */
+.page-transition {
+  animation: fadeIn 0.4s ease-out forwards;
+}
