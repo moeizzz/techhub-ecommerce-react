@@ -15,7 +15,7 @@ const Home = () => {
   // 🎛️ MASTER DESIGN TOGGLE
   // Change this to 'false' to switch back to the static image!
   // ==========================================
-  const USE_SLIDER = true; 
+  const USE_SLIDER = false; 
 
   const mockProducts = [
     // ... (Keep your existing mockProducts array here) ...
