@@ -8,8 +8,10 @@ import Products from './pages/Products';
 import Contact from './pages/Contact';
 import ProductDetails from './pages/ProductDetails';
 import Auth from './pages/Auth';
-import Cart from './pages/Cart';         // 1. ADDED THIS IMPORT
-import Checkout from './pages/Checkout'; // 2. ADDED THIS IMPORT
+import Cart from './pages/Cart';
+import Checkout from './pages/Checkout';
+import OrderSuccess from './pages/OrderSuccess';
+import Admin from './pages/Admin';
 
 function App() {
   return (
@@ -24,8 +26,10 @@ function App() {
             <Route path="/contact" element={<Contact />} />
             <Route path="/product/:id" element={<ProductDetails />} />
             <Route path="/auth" element={<Auth />} />
-            <Route path="/cart" element={<Cart />} />           {/* 3. ADDED CART ROUTE */}
-            <Route path="/checkout" element={<Checkout />} />   {/* 4. ADDED CHECKOUT ROUTE */}
+            <Route path="/cart" element={<Cart />} />
+            <Route path="/checkout" element={<Checkout />} />
+            <Route path="/order-success" element={<OrderSuccess />} />
+            <Route path="/admin" element={<Admin />} />
             <Route path="*" element={<div className="text-center mt-5"><h2>Page Not Found</h2></div>} />
           </Routes>
         </div>

@@ -18,7 +18,7 @@ const ProductCard = ({ product }) => {
 
                     {/* The Link sends the user to the Product Description Page */}
                     <div className="mt-auto">
-                        <Button as={Link} to={`/product/${product.id}`} variant="outline-primary" className="w-100 fw-semibold">
+                        <Button as={Link} to={`/product/${product._id}`} variant="outline-primary" className="w-100 fw-semibold">
                             View Details
                         </Button>
                     </div>
